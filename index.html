@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BonusMax - Credit Card Points Optimizer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            background: #fff;
+            color: #667eea;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            background: #f8f9fa;
+        }
+        
+        .price {
+            font-size: 0.9rem;
+            margin-top: 15px;
+            opacity: 0.9;
+        }
+        
+        .features {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #2d3748;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            transition: transform 0.2s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+        
+        .feature-card p {
+            color: #4a5568;
+            line-height: 1.7;
+        }
+        
+        .benefits {
+            padding: 80px 20px;
+            background: white;
+        }
+        
+        .benefits h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #2d3748;
+        }
+        
+        .benefit-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .benefit-item .check {
+            color: #48bb78;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .testimonials {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonial {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+        
+        .testimonial .author {
+            font-weight: 600;
+            font-style: normal;
+        }
+        
+        .cta-section {
+            padding: 80px 20px;
+            text-align: center;
+            background: #2d3748;
+            color: white;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        footer {
+            background: #1a202c;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .features h2, .benefits h2, .testimonials h2, .cta-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Maximize Your Credit Card Bonus Miles Rewards</h1>
+            <p>The Ultimate Excel Tool for Credit Card Churning Strategy for USA Airlines and Qantas</p>
+            <p>Stop leaving thousands of dollars in bonus points on the table. Our powerful optimization tool helps you plan the perfect credit card churning strategy to maximize your rewards.</p>
+            <a href="#purchase" class="cta-button">Get Started with BonusMax</a>
+            <div class="price">$24.99 USD — one-time purchase</div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Powerful Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>The Automated "Bonus Engine"</h3>
+                    <p>Never miss a sign-up bonus deadline again. Track the exact date you can re-apply for the same bonus and automatically calculate net value to see the true profit of every card application.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Strategic "Player 2" & Multi-Card Management</h3>
+                    <p>Seamlessly manage cards for yourself and a spouse or partner in one unified dashboard. Clear visual indicators show when your next annual fee is due, helping you decide whether to keep, cancel, or downgrade each card.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>The "Smart Redemption" Suite</h3>
+                    <p>Built-in calculator tells you if a flight is a good deal based on current valuations using Dollar Per Point analysis. Instantly see which bank bonus miles transfer to which airlines, and track your lifetime travel savings in a historical redemption log.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>"Bank-Grade" Privacy & Security</h3>
+                    <p>Your financial data stays 100% offline on your hard drive. No linking bank accounts, no cloud storage, and no data selling. Protected by industry-standard encryption with lifetime access and no monthly subscriptions—buy once, use forever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <h2>Why Credit Card Churners Love BonusMax</h2>
+            <div class="benefit-list">
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <div>
+                        <strong>Save Countless Hours</strong> - No more spreadsheet chaos. Everything you need is in one organized tool. Simply add the offer and the tool will rank it for you based on true value.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <div>
+                        <strong>Avoid Costly Mistakes</strong> - The tool warns you about issuer-specific rules, application velocity concerns, and timing issues that could cost you valuable bonuses.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <div>
+                        <strong>Earn 200K+ More Miles Annually</strong> - On average, users earn an additional 100-200k Miles per year by following optimized strategies versus random applications.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <div>
+                        <strong>Works in Excel or Google Sheets</strong> - Compatible with Microsoft Excel 2016+ and Google Sheets. No special software or subscriptions required beyond the one-time purchase.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"This tool paid for itself after my first optimized card application. I earned 75,000 points in 3 months following the strategy it laid out. Absolute game-changer!"</p>
+                    <div class="author">— Sarah M., Points Enthusiast</div>
+                </div>
+                
+                <div class="testimonial">
+                    <p>"As someone who was nervous about churning, having a clear roadmap made all the difference. The risk warnings helped me avoid mistakes and I'm now booking first class flights with points!"</p>
+                    <div class="author">— David K., First-Time Churner</div>
+                </div>
+                
+                <div class="testimonial">
+                    <p>"I've been churning for years but was doing it inefficiently. This tool helped me optimize my strategy and I've doubled my annual points haul. Wish I'd found this sooner."</p>
+                    <div class="author">— Michael T., Veteran Churner</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="purchase">
+        <div class="container">
+            <h2>Start Maximizing Your Rewards Today</h2>
+            <p>Join thousands of savvy travelers who are earning premium rewards smarter and faster</p>
+            <a href="#" class="cta-button">Get BonusMax — $24.99</a>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.9;">Instant download • One-time purchase</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 BonusMax. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Disclaimer: Credit card applications may affect your credit score. Use responsibly.</p>
+        </div>
+    </footer>
+</body>
+</html>
